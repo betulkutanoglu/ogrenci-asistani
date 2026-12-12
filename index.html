@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Öğrenci Asistanı - Giriş Yap</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Tema değiştir">🌙</button>
+
+  <div class="card">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg>
+      </div>
+      Öğrenci Asistanı
+    </div>
+
+    <div id="main">
+      <h1>Çalışma alanına giriş yap</h1>
+      <p class="sub">Ders materyallerine, terim korumalı özetlere ve kaynak referanslı testlere eriş.</p>
+
+      <div class="tabs">
+        <button type="button" class="tab active" id="tabSifre">Şifre ile Giriş</button>
+        <button type="button" class="tab" id="tabKod">E-posta Kodu</button>
+      </div>
+
+      <form id="form" novalidate>
+        <div class="row"><label for="email">E-posta Adresi</label></div>
+        <div class="field">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <input id="email" type="email" placeholder="ad.soyad@universite.edu.tr" autocomplete="email">
+        </div>
+
+        <div id="sifreBlok">
+          <div class="row">
+            <label for="sifre">Şifre</label>
+            <button type="button" class="link" id="unuttum">Şifremi Unuttum</button>
+          </div>
+          <div class="field">
+            <svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <input id="sifre" type="password" placeholder="Şifrenizi girin" autocomplete="current-password">
+            <button type="button" class="eye" id="goz" aria-label="Şifreyi göster">
+              <svg viewBox="0 0 24 24" id="gozIkon"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="msg" id="msg"></div>
+        <button class="btn-main" id="gonder" type="submit">Giriş Yap</button>
+      </form>
+
+      <hr>
+
+      <div class="panel">
+        <h2><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg><span>Şifre ve Hesap İşlemleri</span></h2>
+        <p>Şifreni unuttuysan sıfırlama kodu isteyebilir, yeni şifre oluşturabilir veya yeni öğrenci hesabı açabilirsin.</p>
+        <div class="btns">
+          <button type="button" class="btn-outline" id="yeniSifre">Yeni Şifre Oluştur</button>
+          <a class="btn-fill" href="index.html">Kayıt Ol</a>
+        </div>
+      </div>
+
+      <p class="note">Yüklediğiniz ders materyalleri yalnızca kişisel çalışma alanınızda izole olarak saklanır.</p>
+    </div>
+
+    <div class="success" id="success">
+      <div class="tick">✅</div>
+      <h1 id="basari">Giriş yapıldı!</h1>
+      <p class="sub" id="kimlik"></p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
