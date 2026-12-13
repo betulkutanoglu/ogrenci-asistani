@@ -64,16 +64,16 @@ function setKayit(k) {
   if (k) {
     baslik.textContent = "Hesap oluştur";
     altYazi.textContent = "E-posta ve şifreni yaz, hesabını hemen oluşturalım.";
-    sekmeler.style.display = "none";
-    unuttumBtn.style.display = "none";
+    sekmeler.style.visibility = "hidden";
+    unuttumBtn.style.visibility = "hidden";
     gonder.textContent = "Kayıt Ol";
     kayitLink.textContent = "Giriş Yap";
     sifre.setAttribute("autocomplete", "new-password");
   } else {
     baslik.textContent = "Çalışma alanına giriş yap";
     altYazi.textContent = "Ders materyallerine, terim korumalı özetlere ve kaynak referanslı testlere eriş.";
-    sekmeler.style.display = "flex";
-    unuttumBtn.style.display = "";
+    sekmeler.style.visibility = "visible";
+    unuttumBtn.style.visibility = "visible";
     gonder.textContent = "Giriş Yap";
     kayitLink.textContent = "Kayıt Ol";
     sifre.setAttribute("autocomplete", "current-password");
@@ -160,3 +160,15 @@ document.getElementById("form").addEventListener("submit", function (e) {
     basariGoster("Giriş yapıldı!", email + " ile giriş yaptın.");
   });
 });
+/* ---- Kart boyunu sabit tut ---- */
+var formEl = document.getElementById("form");
+function sabitleBoy() {
+  var onceki = sifreBlok.style.display;
+  sifreBlok.style.display = "block";
+  formEl.style.minHeight = "";
+  formEl.style.minHeight = formEl.offsetHeight + "px";
+  sifreBlok.style.display = onceki;
+}
+window.addEventListener("load", sabitleBoy);
+window.addEventListener("resize", sabitleBoy);
+if (document.fonts && document.fonts.ready) { document.fonts.ready.then(sabitleBoy); }
