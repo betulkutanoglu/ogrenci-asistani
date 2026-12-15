@@ -21,18 +21,18 @@
 /* Karanlık mod: telefon karanlıksa otomatik, ya da sağ üstteki butonla */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --page: #121A33; --card: #1B2543; --primary: #3F62A0; --primary-text: #FFFFFF;
-    --logo-bg: #2A3A66; --input-bg: #243055; --tabs-bg: #222D4F; --border: #34416B;
+    --page: #0e1427; --card: #1B2543; --primary: #2d4774; --primary-text: #FFFFFF;
+    --logo-bg: #6B4E8F; --input-bg: #243055; --tabs-bg: #222D4F; --border: #34416B;
     --text: #F1F4FF; --muted: #A9B3D1; --link: #86B2FF; --panel: #202B4C;
-    --btn2-bg: #1B2543; --btn2-text: #F1F4FF; --error: #FF9C94; --shadow: rgba(0,0,0,0.45);
+    --btn2-bg: #222f58; --btn2-text: #F1F4FF; --error: #FF9C94; --shadow: rgba(0,0,0,0.45);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --page: #121A33; --card: #1B2543; --primary: #3F62A0; --primary-text: #FFFFFF;
-  --logo-bg: #2A3A66; --input-bg: #243055; --tabs-bg: #222D4F; --border: #34416B;
+  --page:#0e1427; --card: #1B2543; --primary:#2d4774; --primary-text: #FFFFFF;
+  --logo-bg: #6B4E8F; --input-bg: #243055; --tabs-bg: #222D4F; --border: #34416B;
   --text: #F1F4FF; --muted: #A9B3D1; --link: #86B2FF; --panel: #202B4C;
-  --btn2-bg: #1B2543; --btn2-text: #F1F4FF; --error: #FF9C94; --shadow: rgba(0,0,0,0.45);
+  --btn2-bg: #222f58; --btn2-text: #F1F4FF; --error: #FF9C94; --shadow: rgba(0,0,0,0.45);
   color-scheme: dark;
 }
 
@@ -48,8 +48,8 @@ body {
   font-size: 20px; cursor: pointer; z-index: 5;
 }
 .card {
-  width: 100%; max-width: 390px; background: var(--card); border: 1px solid var(--border);
-  border-radius: 16px; padding: 24px 20px; box-shadow: 0 10px 30px var(--shadow);
+  width: 100%; max-width: 370px; background: var(--card); border: 1px solid var(--border);
+  border-radius: 18px; padding: 24px 24px; box-shadow: 0 10px 30px var(--shadow);
 }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; margin-bottom: 18px; }
 .logo { width: 40px; height: 40px; border-radius: 10px; background: var(--logo-bg); display: grid; place-items: center; color: #fff; }
